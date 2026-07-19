@@ -1,1 +1,3 @@
-print("Login Module")
+
+print("Enter Name: ")
+print("Enter Password: ")
